@@ -946,4 +946,4 @@ Cindy Duque Estrada	Ingeniera civil	Me parece importante porque incentiva a que 
 ________________________________________
 Bibliografía
 (Última modificación: 23/03/2019. “Emisiones de CO2 aceleraron su crecimiento en 2018”. En: [https://www.dw.com](https://www.dw.com/es/emisiones-de-co2-aceleraron-su-crecimiento-en-2018/a-48064544?fbclid=IwAR0UOsvkxdCs8cnV9_ZdQgbucouIRC9cBm3mYObT8XNsQbC45lfjaWsx8M#:~:text=Las%20emisiones%20globales%20de%20di%C3%B3xido,China%2C%20India%20y%20Estados%20Unidos)/Consultado: 22/05/2020).
-Autores: Alejandro López Gaviria, Isabella Londoño Ramírez, Valentina Duque Estrada, Sarai Restrepo Rodríguez
+Autores: Estefania Rodríguez Agudelo,Jaleison torres,Lizeth Carolina Gantiva y Sara Carolina Molina
