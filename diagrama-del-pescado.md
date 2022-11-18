@@ -829,36 +829,7 @@ Objetivo | Facilitar su tiempo y   entrega fácil
 <p class=MsoNormal style='margin-bottom:9.65pt'><span style='font-size:18.0pt;
 mso-bidi-font-size:11.0pt;line-height:107%'>6° validación</span><o:p></o:p></p>
 
-<p class=MsoNormal style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
-margin-left:1.5pt'><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shapetype
- id="_x0000_t75" coordsize="21600,21600" o:spt="75" o:preferrelative="t"
- path="m@4@5l@4@11@9@11@9@5xe" filled="f" stroked="f">
- <v:stroke joinstyle="miter"/>
- <v:formulas>
-  <v:f eqn="if lineDrawn pixelLineWidth 0"/>
-  <v:f eqn="sum @0 1 0"/>
-  <v:f eqn="sum 0 0 @1"/>
-  <v:f eqn="prod @2 1 2"/>
-  <v:f eqn="prod @3 21600 pixelWidth"/>
-  <v:f eqn="prod @3 21600 pixelHeight"/>
-  <v:f eqn="sum @0 0 1"/>
-  <v:f eqn="prod @6 1 2"/>
-  <v:f eqn="prod @7 21600 pixelWidth"/>
-  <v:f eqn="sum @8 21600 0"/>
-  <v:f eqn="prod @7 21600 pixelHeight"/>
-  <v:f eqn="sum @10 21600 0"/>
- </v:formulas>
- <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
- <o:lock v:ext="edit" aspectratio="t"/>
-</v:shapetype><v:shape id="Picture_x0020_4656" o:spid="_x0000_i1025" type="#_x0000_t75"
- style='width:387pt;height:176.25pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="file:///C:/Users/Andres/AppData/Local/Temp/msohtmlclip1/01/clip_image001.png"
-  o:title=""/>
-</v:shape><![endif]--><![if !vml]><img width=516 height=235
-src="file:///C:/Users/Andres/AppData/Local/Temp/msohtmlclip1/01/clip_image002.gif"
-v:shapes="Picture_x0020_4656"><![endif]></span><o:p></o:p></p>
 
-<!--EndFragment-->
 </body>
 
 </html>
