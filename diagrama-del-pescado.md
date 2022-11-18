@@ -1,7 +1,20 @@
-# Proyecto The Bookseller
+### Auxiliar en sistemas informáticos1
 
-### Diagrama de espina de pescado
-![diagrama del pescado](https://user-images.githubusercontent.com/111925069/202805040-48e7c2b0-2e7d-4052-a04a-6a21b7715456.png)
+### Integrantes del Grupo de trabajo
+
+lizeth carolina gantiva 
+estefania rodriguez
+Sara Carolina Molina
+Jaleison torres
+
+1° titulo del proyecto
+Aplicación “compras fácil”
+2° Diagrama espina de pescado
+Información importante
+Adquirida para el usuario
+No pide requisitos
+
+![diagrama del pescado2](https://user-images.githubusercontent.com/111925069/202813577-27b055fc-3bdc-4081-b37a-76a4d80fd823.png)
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -25,11 +38,7 @@ o\:* {behavior:url(#default#VML);}
 w\:* {behavior:url(#default#VML);}
 .shape {behavior:url(#default#VML);}
 </style>
-<![endif]--><!--[if gte mso 9]><xml>
- <o:OfficeDocumentSettings>
-  <o:AllowPNG/>
- </o:OfficeDocumentSettings>
-</xml><![endif]-->
+<![endif]-->
 <link rel=themeData
 href="file:///C:/Users/Andres/AppData/Local/Temp/msohtmlclip1/01/clip_themedata.thmx">
 <link rel=colorSchemeMapping
@@ -38,7 +47,7 @@ href="file:///C:/Users/Andres/AppData/Local/Temp/msohtmlclip1/01/clip_colorschem
  <w:WordDocument>
   <w:View>Normal</w:View>
   <w:Zoom>0</w:Zoom>
-  <w:TrackMoves/>
+  <w:TrackMoves>false</w:TrackMoves>
   <w:TrackFormatting/>
   <w:HyphenationZone>21</w:HyphenationZone>
   <w:PunctuationKerning/>
@@ -60,7 +69,9 @@ href="file:///C:/Users/Andres/AppData/Local/Temp/msohtmlclip1/01/clip_colorschem
    <w:EnableOpenTypeKerning/>
    <w:DontFlipMirrorIndents/>
    <w:OverrideTableStyleHps/>
+   <w:UseFELayout/>
   </w:Compatibility>
+  <w:DoNotOptimizeForBrowser/>
   <m:mathPr>
    <m:mathFont m:val="Cambria Math"/>
    <m:brkBin m:val="before"/>
@@ -671,13 +682,6 @@ href="file:///C:/Users/Andres/AppData/Local/Temp/msohtmlclip1/01/clip_colorschem
 	mso-generic-font-family:swiss;
 	mso-font-pitch:variable;
 	mso-font-signature:-469750017 -1073732485 9 0 511 0;}
-@font-face
-	{font-family:"Segoe UI";
-	panose-1:2 11 5 2 4 2 4 2 2 3;
-	mso-font-charset:0;
-	mso-generic-font-family:swiss;
-	mso-font-pitch:variable;
-	mso-font-signature:-469750017 -1073683329 9 0 511 0;}
  /* Style Definitions */
  p.MsoNormal, li.MsoNormal, div.MsoNormal
 	{mso-style-unhide:no;
@@ -691,37 +695,29 @@ href="file:///C:/Users/Andres/AppData/Local/Temp/msohtmlclip1/01/clip_colorschem
 	mso-pagination:widow-orphan;
 	font-size:11.0pt;
 	font-family:"Calibri",sans-serif;
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
 	mso-fareast-font-family:Calibri;
-	mso-fareast-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:"Times New Roman";
-	mso-bidi-theme-font:minor-bidi;
-	mso-fareast-language:EN-US;}
+	color:black;}
 .MsoChpDefault
 	{mso-style-type:export-only;
 	mso-default-props:yes;
 	font-family:"Calibri",sans-serif;
 	mso-ascii-font-family:Calibri;
 	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:Calibri;
-	mso-fareast-theme-font:minor-latin;
+	mso-fareast-font-family:"Times New Roman";
+	mso-fareast-theme-font:minor-fareast;
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
 	mso-bidi-font-family:"Times New Roman";
-	mso-bidi-theme-font:minor-bidi;
-	mso-fareast-language:EN-US;}
+	mso-bidi-theme-font:minor-bidi;}
 .MsoPapDefault
 	{mso-style-type:export-only;
 	margin-bottom:8.0pt;
 	line-height:107%;}
 @page WordSection1
 	{size:612.0pt 792.0pt;
-	margin:70.85pt 3.0cm 70.85pt 3.0cm;
-	mso-header-margin:35.4pt;
-	mso-footer-margin:35.4pt;
+	margin:70.5pt 3.0cm 96.5pt 3.0cm;
+	mso-header-margin:36.0pt;
+	mso-footer-margin:36.0pt;
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
@@ -751,8 +747,24 @@ div.WordSection1
 	mso-hansi-font-family:Calibri;
 	mso-hansi-theme-font:minor-latin;
 	mso-bidi-font-family:"Times New Roman";
-	mso-bidi-theme-font:minor-bidi;
-	mso-fareast-language:EN-US;}
+	mso-bidi-theme-font:minor-bidi;}
+table.TableGrid
+	{mso-style-name:TableGrid;
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-unhide:no;
+	mso-style-parent:"";
+	mso-padding-alt:0cm 0cm 0cm 0cm;
+	mso-para-margin:0cm;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;}
 </style>
 <![endif]-->
 </head>
@@ -760,190 +772,93 @@ div.WordSection1
 <body lang=ES-CO style='tab-interval:35.4pt;word-wrap:break-word'>
 <!--StartFragment-->
 
-<p class=MsoNormal style='margin-top:18.0pt;margin-right:0cm;margin-bottom:
-12.0pt;margin-left:0cm;line-height:normal;mso-outline-level:1;background:white'><b><span
-style='font-size:24.0pt;font-family:"Segoe UI",sans-serif;mso-fareast-font-family:
-"Times New Roman";color:#24292F;mso-font-kerning:18.0pt;mso-fareast-language:
-ES-CO'>Declaración de la situación problema<o:p></o:p></span></b></p>
+<p class=MsoNormal style='margin-top:0cm;margin-right:0cm;margin-bottom:6.95pt;
+margin-left:-.25pt;text-indent:-.5pt'><span style='font-size:16.0pt;mso-bidi-font-size:
+11.0pt;line-height:107%'>3° Declaración de la situación del problema</span><o:p></o:p></p>
 
-<p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal;background:
-white'><span style='font-size:12.0pt;font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Times New Roman";color:#24292F;mso-fareast-language:
-ES-CO'>Según Deutsche Welle (DW) la acumulación de CO₂ se ha acelerado un 1.7%
-en los últimos años, aportando así al deterioro de la calidad del aire del
-mundo. Los sectores que más contaminan son las fuentes móviles y la industria,
-con un 82% y 18% de las emisiones respectivamente.<o:p></o:p></span></p>
+<p class=MsoNormal style='margin-top:0cm;margin-right:0cm;margin-bottom:7.65pt;
+margin-left:-.25pt;text-align:justify;text-justify:inter-ideograph;text-indent:
+-.5pt;line-height:110%'><span style='font-size:14.0pt;mso-bidi-font-size:11.0pt;
+line-height:110%'>Esta aplicación tiene el riesgo de retraso de entrega, a la
+hora de la entrega este haga pasar por mayor de edad y no lo sea, o el cliente
+sea un estafador para robar una entrega de alta cantidad libros.</span><o:p></o:p></p>
 
-<p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal;background:
-white'><span style='font-size:12.0pt;font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Times New Roman";color:#24292F;mso-fareast-language:
-ES-CO'>Con respecto a las fuentes móviles, entre las cuales se incluyen los
-vehículos de carga (los que más contaminan) y los que transportan personas. Se
-vio la necesidad de buscar nuevas formas de movilización que contribuyan al uso
-de alternativas limpias de estos últimos, de tal manera que desplazarse por la
-ciudad sea un asunto amigable con el medio ambiente que asista a la reducción
-de la cantidad de emisiones y a la par beneficie a los usuarios en cuanto a
-salud, ya que evita el riesgo de contraer enfermedades respiratorias, el
-sedentarismo y tener una vida más activa.<o:p></o:p></span></p>
-
-<p class=MsoNormal style='line-height:normal;background:white'><span
-style='font-size:12.0pt;font-family:"Segoe UI",sans-serif;mso-fareast-font-family:
-"Times New Roman";color:#24292F;mso-fareast-language:ES-CO'>(Deutsche Welle
-(DW), “Emisiones de CO2 aceleraron su crecimiento en 2018 ”26/03/2019)<o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-top:18.0pt;margin-right:0cm;margin-bottom:
-12.0pt;margin-left:0cm;line-height:normal;mso-outline-level:1;background:white'><b><span
-style='font-size:24.0pt;font-family:"Segoe UI",sans-serif;mso-fareast-font-family:
-"Times New Roman";color:#24292F;mso-font-kerning:18.0pt;mso-fareast-language:
-ES-CO'>Identificación de los interesados<o:p></o:p></span></b></p>
+<p class=MsoNormal style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
+margin-left:-.25pt;text-align:justify;text-justify:inter-ideograph;text-indent:
+-.5pt;line-height:110%'><span style='font-size:14.0pt;mso-bidi-font-size:11.0pt;
+line-height:110%'>4°Identificacion y descripción de los interesados</span><o:p></o:p></p>
 
 
 
-Identificación   de los interesados
---
-Personas que usarán el sistema | Personas interesadas en el   sistema | Entidades
-Ciudadanos entre las edades de   14 a 25 años | Aplicaciones como: Area   Metropolitana 24/7, BiciUsuarios Bogotá, Biko, Ruta Primavera | I.E Javiera Londoño
-Estudiantes universitarios y   bachilleres en los grados de 9°, 10° y 11° |   | Secretaria de Educación,   Secretaria de Movilidad, Padres de Familia, Sistemas de Transporte Masivo   (SITVA)
+Nombre | Usuario de mercadeo
+-- | --
+Función | entra a la pagina ya que   no se registra si no que busca el libro de su preferencia y hace la   reservación
+Referencia | Super alta
+Rol en el sistema | Usuarios de la app the   bookseller
+contacto | Yeisonherman031@hotmail.com
+responsabilidad | Registrarse con su correo
+Disponibilidad | Disponibilidad como   usuario de mercadeo
+Objetivo | Facilitar su tiempo y   entrega fácil
+Nombre | Usuario tienda baja
+Función | entra a la pagina ya que   no se registra si no que busca el libro de su preferencia y hace la   reservación
+Referencia | baja
+Rol en el sistema | Usuario de la app the   bookseller
+Contacto | carolina1@hotmail.com
+Responsabilidad | por medio de la   reservacion
+Disponibilidad | Disponibilidad como   usuario de tienda baja
+Objetivo | Facilitar su tiempo y   entrega fácil
+Nombre | Usuario tienda alta
+Función | entra a la pagina ya que   no se registra si no que busca el libro de su preferencia y hace la   reservación
+Referencia | Alta
+Rol en el sistema | Usuario de la app the   bookteller
+Contacto | Yessicatabar02@hotmail.com
+Responsabilidad | con la reserva
+Disponibilidad | Disponibilidad como   usuario de tienda alta
+Objetivo | Facilitar su tiempo y   entrega fácil
+Nombre | Usuario entre otros
+Función | Debe de iniciar sesión   como usuario entre otros para pedir una mínima cantidad
+Referencia | minima
+Rol en el sistema | Usuario de la app the   bookseller
+Contacto | Lorenalopez93@hotmail.com
+Responsabilidad | con la reserva
+Disponibilidad | Disponibilidad como   usuarios de entre otros
+Objetivo | Facilitar su tiempo y   entrega fácil
 
 
 
-<div class=MsoNormal align=center style='margin-top:18.0pt;margin-right:0cm;
-margin-bottom:18.0pt;margin-left:0cm;text-align:center;line-height:normal;
-background:white'><span style='font-size:12.0pt;font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Times New Roman";color:#24292F;mso-fareast-language:
-ES-CO'>
+<p class=MsoNormal style='margin-bottom:9.65pt'><span style='font-size:18.0pt;
+mso-bidi-font-size:11.0pt;line-height:107%'>6° validación</span><o:p></o:p></p>
 
-<hr size=4 width="100%" align=center>
-
-</span></div>
-
-<p class=MsoNormal style='margin-top:18.0pt;margin-right:0cm;margin-bottom:
-12.0pt;margin-left:0cm;line-height:normal;mso-outline-level:3;background:white'><b><span
-style='font-size:15.0pt;font-family:"Segoe UI",sans-serif;mso-fareast-font-family:
-"Times New Roman";color:#24292F;mso-fareast-language:ES-CO'>Bibliografía<o:p></o:p></span></b></p>
-
-<p class=MsoNormal style='margin-bottom:0cm;line-height:normal;background:white'><span
-style='font-size:12.0pt;font-family:"Segoe UI",sans-serif;mso-fareast-font-family:
-"Times New Roman";color:#24292F;mso-fareast-language:ES-CO'>(Última
-modificación: 23/03/2019. “Emisiones de CO2 aceleraron su crecimiento en 2018”.
-En:&nbsp;<a
-href="https://www.dw.com/es/emisiones-de-co2-aceleraron-su-crecimiento-en-2018/a-48064544?fbclid=IwAR0UOsvkxdCs8cnV9_ZdQgbucouIRC9cBm3mYObT8XNsQbC45lfjaWsx8M#:~:text=Las%20emisiones%20globales%20de%20di%C3%B3xido,China%2C%20India%20y%20Estados%20Unidos"><span
-style='color:blue'>https://www.dw.com</span></a>/Consultado: 22/05/2020).<o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-bottom:0cm;line-height:normal;background:white'><span
-style='font-size:9.0pt;font-family:"Segoe UI",sans-serif;mso-fareast-font-family:
-"Times New Roman";color:#24292F;mso-fareast-language:ES-CO'>Autores: Alejandro
-López Gaviria, Isabella Londoño Ramírez, Valentina Duque Estrada, Sarai
-Restrepo Rodríguez<o:p></o:p></span></p>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
+<p class=MsoNormal style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
+margin-left:1.5pt'><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shapetype
+ id="_x0000_t75" coordsize="21600,21600" o:spt="75" o:preferrelative="t"
+ path="m@4@5l@4@11@9@11@9@5xe" filled="f" stroked="f">
+ <v:stroke joinstyle="miter"/>
+ <v:formulas>
+  <v:f eqn="if lineDrawn pixelLineWidth 0"/>
+  <v:f eqn="sum @0 1 0"/>
+  <v:f eqn="sum 0 0 @1"/>
+  <v:f eqn="prod @2 1 2"/>
+  <v:f eqn="prod @3 21600 pixelWidth"/>
+  <v:f eqn="prod @3 21600 pixelHeight"/>
+  <v:f eqn="sum @0 0 1"/>
+  <v:f eqn="prod @6 1 2"/>
+  <v:f eqn="prod @7 21600 pixelWidth"/>
+  <v:f eqn="sum @8 21600 0"/>
+  <v:f eqn="prod @7 21600 pixelHeight"/>
+  <v:f eqn="sum @10 21600 0"/>
+ </v:formulas>
+ <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
+ <o:lock v:ext="edit" aspectratio="t"/>
+</v:shapetype><v:shape id="Picture_x0020_4656" o:spid="_x0000_i1025" type="#_x0000_t75"
+ style='width:387pt;height:176.25pt;visibility:visible;mso-wrap-style:square'>
+ <v:imagedata src="file:///C:/Users/Andres/AppData/Local/Temp/msohtmlclip1/01/clip_image001.png"
+  o:title=""/>
+</v:shape><![endif]--><![if !vml]><img width=516 height=235
+src="file:///C:/Users/Andres/AppData/Local/Temp/msohtmlclip1/01/clip_image002.gif"
+v:shapes="Picture_x0020_4656"><![endif]></span><o:p></o:p></p>
 
 <!--EndFragment-->
 </body>
 
 </html>
-
-Declaración de la situación problema
-Según Deutsche Welle (DW) la acumulación de CO₂ se ha acelerado un 1.7% en los últimos años, aportando así al deterioro de la calidad del aire del mundo. Los sectores que más contaminan son las fuentes móviles y la industria, con un 82% y 18% de las emisiones respectivamente.
-Con respecto a las fuentes móviles, entre las cuales se incluyen los vehículos de carga (los que más contaminan) y los que transportan personas. Se vio la necesidad de buscar nuevas formas de movilización que contribuyan al uso de alternativas limpias de estos últimos, de tal manera que desplazarse por la ciudad sea un asunto amigable con el medio ambiente que asista a la reducción de la cantidad de emisiones y a la par beneficie a los usuarios en cuanto a salud, ya que evita el riesgo de contraer enfermedades respiratorias, el sedentarismo y tener una vida más activa.
-(Deutsche Welle (DW), “Emisiones de CO2 aceleraron su crecimiento en 2018 ”26/03/2019)
-Identificación de los interesados
-Identificación de los interesados
-Personas que usarán el sistema	Personas interesadas en el sistema	Entidades
-Ciudadanos entre las edades de 14 a 25 años	Aplicaciones como: Area Metropolitana 24/7, BiciUsuarios Bogotá, Biko, Ruta Primavera	I.E Javiera Londoño
-Estudiantes universitarios y bachilleres en los grados de 9°, 10° y 11°		Secretaria de Educación, Secretaria de Movilidad, Padres de Familia, Sistemas de Transporte Masivo (SITVA)
-________________________________________
-Descripción de los interesados
-Nombre	Ciudadanos
-Función	Usuario
-Relevancia	Alta
-Rol en el sistema	Usuario del aplicativo BiciPoint
-Contacto	Pág. web/App
-Responsabilidad	Utilizar el aplicativo adecuadamente para el propósito por el que fue creado, es decir, que se motiven a usar la bicicleta como medio de transporte alterno a los automóviles, con el fin de reducir los niveles excesivos de contaminación por dióxido de carbono.
-Conocimientos	No requiere ningún conocimiento previo para manejar la aplicación, sin embargo que la persona sea consiente de la razón inicial por la que nace y decide usar la app, seria una agregado a su ser como ciudadano responsable.
-Disponibilidad	Disponibilidad del usuario
-Objetivos	El usuario debe de tomar conciencia sobre el uso de los automóviles que afectan la calidad del aire en la ciudad y ver la bicicleta como un medio de transporte que se puede utilizar en la cotidianidad.
-________________________________________
-Nombre	Grupo de desarrollo
-Función	Administradores, gerencia
-Relevancia	Alta
-Rol en el sistema	Administradores de la aplicación
-Responsabilidad	Desarrollar la aplicación con las especificaciones requeridas por el usuario. Asegurarse de que la aplicación funcione correctamente y que sea lo mas intuitiva posible para el usuario.
-Conocimientos	Conocer y manejar los lenguajes de desarrollo de software requeridos para desarrollar a app. conocer las metodologías adecuadas del ciclo de vida software para elegir lamas eficiente.
-Disponibilidad	Debe de tener una disponibilidad dependiente de las necesidades que tengan los usuarios.
-Objetivos	Desarrollar la aplicación correctamente, que sea funcional y que cumpla las expectativas del /los usuarios.
-________________________________________
-Nombre	Sistema de transporte masivo
-Función	Entidades de transporte
-Relevancia	Alta
-Rol en el sistema	Entidades que usan la aplicación como medio publicitario y de provecho útil
-Responsabilidad	Hacer que los usuarios que recurran a sus servicios se sientan cómodos con la calidad del servicio. Cuando nuestra aplicación este vinculada con estas entidades, es responsabilidad de ellos asegurarse de que los servicios que vamos a prestar, se incluyan.
-Conocimientos	conocer los diferentes servicios que tiene nuestra aplicación, como funcionan, para tener la capacidad de poderle explicar a los usuarios como funcionan.
-Disponibilidad	Horarios de atención y servicio que se presten normalmente a los usuarios
-Objetivos	crear una red de transporte masivo que conecte a toda la ciudad de una manera eficiente, por otra parte, con solo saber montar en cicla, fomentar la actividad física y el transporte limpio.
-________________________________________
-Nombre	Hacker
-Función	Tergiversar o robar la información
-Relevancia	Alta
-Rol en el sistema	Usuario dentro del aplicativo de BiciPoint
-Contacto	Normalmente no hay
-Responsabilidad	Analizar los movimientos de la app y de su análisis y estudio, concluir en que momentos la aplicación es frágil para atacar.
-Conocimientos	Conocer los métodos que existen para ingresar a un sistema ya sea desde un dispositivo remoto o utilizando Malware, troyanos, o Virus
-Disponibilidad	En el momento en que se dispongan a realizar este ataque
-Objetivos	Estos actores, tienen como objetivo, la mayoría de veces, robar información de los usuarios, o tergiversar las puntuaciones o copiar el mismo código de la app para robar la idea.
-________________________________________
-Nombre	Biko
-Función	Competencia
-Relevancia	Media
-Relevancia	Usuario dentro del aplicativo
-Contacto	https://twitter.com/bikoapp?lang=es , https://www.facebook.com/Bikoapp/
-Responsabilidad	Biko como competencia, tiene la responsabilidad de mantener su aplicación actualizada y funcional, con el fin de evitar la competencia en el mercado
-Conocimientos	Saber de la existencia de la competencia para poder monitorearla y saber que avances ha tenido para superar el avance de la competencia.
-Disponibilidad	La disponibilidad que manejen dentro de su equipo de trabajo.
-Objetivos	Mantener un estándar de calidad con la finalidad de evitar que a la aparición de una app similar, el publico objetivo deje de usar la aplicación
-________________________________________
-Nombre	Institución Educativa Javiera Londoño
-Función	Centro de educación pública
-Relevancia	Media
-Rol en el sistema	Directiva que gestiona el proyecto
-Contacto	https://www.javiera.edu.co/
-Responsabilidad	Permitir que los docentes de la Institución politécnico Jaime Isaza Cadavid nos den sus clases para poder desarrollar la app. Encontrar posibles usuarios dentro de esta institución.
-Conocimientos	Tener conocimiento de que el politécnico JIC nos esta dando clases dentro de la institución. Hacer conocer la aplicación a los estudiantes de la institución, mostrándoles la interfaz de usuario, como funciona la aplicación y porque soluciona la problemática planteada.
-Disponibilidad	En las hora que nos permitan hacerlo, tanto las clases como el dar a conocer el proyecto
-Objetivos	Permitir que se den las clases dentro de su institución para nuestra formación en esta área. Y llamar la atención de los estudiantes de los otros grados del colegio para que posiblemente utilicen la aplicación o para atraerlos hacia el desarrollo de software.
-________________________________________
-Nombre	Politécnico Colombiano Jaime Izasa Cadavid
-Función	Institución de educación superior
-Relevancia	Alta
-Rol en el sistema	Entidad que apoya y gestiona el proceso de creación y lanzamiento de la app
-Contacto	https://www.politecnicojic.edu.co/
-Responsabilidad	Brindarnos los conocimientos necesarios para poder desarrollar el sistema y las bases con las cuales por medio de unos docentes.
-Conocimientos	Deben de conocer los lenguajes con los que se van a desarrollar la aplicación a profundidad (HTML, CSS, JavaScript, java, etc.), las metodologías con las cuales se pueden desarrollar un producto de software.
-Disponibilidad	Dentro del horario del horario de la institución y de los tiempos de clase, deben de responde nuestras dudas sobre los temas que nos den en cada clase
-Objetivos	Que los conocimientos y temas dentro de sus pensum, sean transmitidos correctamente a los estudiantes de quienes están a cargo haciéndose responsables por la educación e información que ofrecen
-________________________________________
-Visión del producto
-Es un producto que va dirigido a aquellas personas interesadas en ayudar y promover el cuidado del medio ambiente, a través del uso de medios de transporte limpios con la finalidad de disminuir las exageradas emisiones de carbono. BiciPoint es una aplicación móvil que te da una determinada cantidad de puntos por los km que recorras, ya sea mientras usas una bicicleta o caminas, y los cuales se podrán canjear por premios como pasajes de metro, descuentos en entradas de cine, entre otros contando con el apoyo de diversas entidades. A diferencia de su principal competidor Biko, nuestro producto tendrá un mejor manejo de puntos y administración de datos.
-Tablero de visión del producto
-Tablero de visión del producto
-Visión: Es un producto que va dirigido a aquellas personas interesadas en ayudar y promover el cuidado del medio ambiente, a través del uso de medios de transporte limpios con la finalidad de disminuir las exageradas emisiones de carbono. BiciPoint es una aplicación móvil que te da una determinada cantidad de puntos por los km que recorras, ya sea mientras usas una bicicleta o caminas, y los cuales se podrán canjear por premios como pasajes de metro, descuentos en entradas de cine, entre otros contando con el apoyo de diversas entidades. A diferencia de su principal competidor Biko, nuestro producto tendrá un mejor manejo de puntos y administración de datos.
-Interesados	Necesidades	Características del producto	Beneficios
-Ciudadanos: Usuarios que van a hacer uso de la app.	Disminuir la acumulación de CO2 en la atmosfera que causa contaminación y maximizando el cambio climático.	Al ingresar a la app se tendrá que registrar para que su progreso dentro del app quede guardado dentro de una base de datos.	Una mejor calidad al aire, así evitando que las personas desarrollen problemas respiratorios.
-Grupo de desarrollo: Grupo de estudiantes que le interesa llevar a cabo la idea que propusieron a desarrollar.	Minimizar el uso de vehículos que contaminan el aire, remplazándolos por bicicletas.	Dentro de la app se propondrán unos objetivos o retos que el usuario puede realizar, al realizarlos recibirá un premio.	Aumentar el interés de montar en bicicleta en las personas.
-Sistemas de transporte masivo: Interesado en hacer un convenio de servicios con nuestra app.	Mejorar el sistema de transporte público y masivo en la ciudad.	Visualización del mapa de ciclo rutas y puestos disponibles.	Ofrecer una disponibilidad inmediata al usuario de bicicletas publicas
-Hackers: Persona o grupo de persona que pretenden atacar la aplicación.	Hacer que las personas utilicen con más frecuencia las bicicletas, dándoles bonificaciones por metas propuestas.	Los convenios que se obtengan con otros medios de transporte como el metro, servirán para premiar o dar beneficios a nuestros usuarios.	Dar un aplicativo para aquellas personas que se movilizan por la ciudad en bicicleta, para que se les haga más fácil y divertido.
-Biko(Competencia): Aplicativo que tenemos como competencia.	Concientizar a las personas en el cuidado responsable y comprometido del planeta.	La App le permitirá establecer una travesía o ruta que desee hacer dentro del valle de aburra, mostrándole una ruta y un tiempo de llegada aproximado	Motivar a las personas que montan en bicicleta a que lo hagan por una bonificación.
-I.E Javiera Londoño: Institución interesada en brindar una formación en el desarrollo de software por medio de Politécnico JIC.	Conocer lugares turísticos, recreativos y deportivos.	Para asegurarnos de que estén utilizando la app en una cicla con un medio de transporte limpio, la app contara con herramientas para medir la velocidad y locación GPS.	Aportar a la reducción de contaminación por carbono
-Politécnico Jaime Isaza Cadavid: Institución interesada en formarnos para poder desarrollar la app haciendo acompañamiento durante el proceso.	Crear espacios sociables, estableciendo un sentido de pertenencia al lugar de apego a la comunidad.	Para las personas que no tengan bicicleta y recurran a "EnCicla” también se les mostrara las estaciones, para que recurran a este servicio desde la app.	Disminuir el tráfico en la ciudad
-________________________________________
-Validación del proyecto con usuarios
-Nombre	Cargo o profesión	¿Por qué crees que es importante y útil la idea de proyecto?	¿Cuál crees que es el público que lo utilizaría o serviría?
-Dairo Franco Patiño	Ingeniero	Estimular el ejercicio, contribuir a no ser parte de la contaminación actual en Medellín, activar la ecomia con los usos de puntos	Los ciudadanos que quieren mejorar la calidad del aire
-Vanesa Guzmán	Ingeniera de sistemas	Porque favorece el uso de medios de transporte limpios, mejora la salud física y crea cultura ciudadana	Principalmente aquellas personas ubicadas en la zona sur de la ciudad, ya que la geografía es más plana, facilitando los desplazamientos, además de aquellas personas que vivan cerca de su lugar de trabajo o estudio. Personas jóvenes con la mentalidad de cuidar el planeta.
-Kevin Arias Córdoba	Analista de BI	Me parece útil porque ayudaría a la disminución del sedentarismo, un problema que está afectando mucho a las personas, pues propicia un riesgo de adquirir enfermedades cardiovasculares, musculares, incluso afectaciones al sueño y la estabilidad mental; por otro lado impacta positivamente en la ágil movilidad de las personas, dadas las problemáticas del tráfico que actualmente presenta la ciudad.	Público en edades entre 18 y 55 años, en cualquier profesión
-Claudia Andrea Ramírez Gómez	Tecnóloga de sistemas, fundadora, dueña y administradora	Porque puede ayudar a crear una ciudad más saludable tanto con el ambiente, como con sus mismos ciudadanos ayudando a que dejen el sedentarismo.	Creo que puede ir más orientado al público juvenil y adulta (no tanto adultos de la tercera edad). Igualmente para las generaciones futuras, sin importar grupo social.
-Cindy Duque Estrada	Ingeniera civil	Me parece importante porque incentiva a que las personas puedan hacer uso de otros medios de transporte que mitigan el impacto negativo al medio ambiente, brindando una solución viable al problema de contaminación que sufre el Valle de Aburrá, y que beneficia económicamente a los usuarios. Este incentivo permite que poco a poco se cree un hábito y conciencia de esta nueva manera de desplazarse.	Sé que lo más factible es que el principal público sea el joven. Entre ellos estudiantes y docentes. Pero este grupo de personas pueden ser ejemplo para los ciudadanos y marcar un cambio que haga diferencia.
-________________________________________
-Bibliografía
-(Última modificación: 23/03/2019. “Emisiones de CO2 aceleraron su crecimiento en 2018”. En: [https://www.dw.com](https://www.dw.com/es/emisiones-de-co2-aceleraron-su-crecimiento-en-2018/a-48064544?
-Autores: Estefania Rodríguez Agudelo,Jaleison torres,Lizeth Carolina Gantiva y Sara Carolina Molina
